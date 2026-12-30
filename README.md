@@ -1,5 +1,9 @@
 # Shreyash AI — NEBULA
 
+![Shreyash AI — NEBULA — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
+
 An original notebook-based AI assistant and experimental inference workspace for Kaggle. Built as a personal B.Tech CSE project by Shreyash Zatale with AI-assisted development.
 
 ## Source versions
